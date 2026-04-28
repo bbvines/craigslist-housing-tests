@@ -1,0 +1,5 @@
+com/example/pages/HousingPage.class
+com/example/base/BaseTest$FailureHandler.class
+com/example/base/BaseTest.class
+com/example/tests/HousingSortingTest.class
+com/example/pages/HomePage.class
